@@ -1,0 +1,17 @@
+.pagination {
+	display: flex;
+	justify-content: flex-end;
+	list-style: none;
+	width: 100px;
+	align-items: center;
+	gap: 1rem;
+}
+
+.paginationDisabled a {
+	color: #cacaca;
+	cursor: default;
+}
+
+.hidePageNumber {
+	display: none;
+}
